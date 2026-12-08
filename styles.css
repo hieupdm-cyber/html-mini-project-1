@@ -1,22 +1,18 @@
-/* 1. Hide all sections by default */
-  /* main section {
+  main section {
     display: none;
-  } */
+  }
 
-/* 2. Show whichever section is clicked/targeted */
-  /* main section:target {
+  main section:target {
     display: block;
-  } */
+  }
 
-/* 3. Show #home by default on initial load */
-  /* main #home {
+  main #home {
     display: block;
-  } */
+  }
 
-/* 4. Hide #home whenever ANY section before it is targeted */
-  /* main section:target ~ #home {
+  main section:target ~ #home {
     display: none;
-  } */
+  }
 
 header {
     text-align: center;
